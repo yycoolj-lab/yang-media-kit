@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T17:27:15.081410+08:00",
+  "last_updated": "2026-12-04T09:45:39.204486+08:00",
   "stats": {
     "facebook_followers": {
       "count": 59000,
@@ -11,22 +11,22 @@
       "url": "https://www.google.com.tw/search?hl=zh-TW&q=%E5%AF%8C%E8%B6%B3%E8%A8%BA%E6%89%80#lrd=0x346917ef63a9ea17:0x9ea9740b26ecc26e,1"
     },
     "tv_episodes": {
-      "count": 130,
-      "display": "130+"
+      "count": 131,
+      "display": "131+"
     },
     "media_exposure": {
-      "count": 212,
-      "display": "212+"
+      "count": 214,
+      "display": "214+"
     },
     "book_sales": {
       "count": 5000,
       "display": "5,000+"
     },
     "youtube_views": {
-      "count": 280786,
-      "display": "28.1萬",
-      "subscribers": 434,
-      "videos": 80,
+      "count": 282922,
+      "display": "28.3萬",
+      "subscribers": 450,
+      "videos": 81,
       "url": "https://www.youtube.com/@yycoolj"
     },
     "podcast_episodes": {
@@ -1599,6 +1599,18 @@
       "channel_id": "UCvipegP35x3-OcAs--PgAig",
       "source": "auto_search",
       "added_date": "2026-11-30"
+    },
+    {
+      "id": "tv-6eb33e79",
+      "show": "健康2.0",
+      "show_network": "TVBS",
+      "title": "中山美穗倒斃浴缸 冬天泡澡慎防血壓忽高忽低！腎臟科醫師鼓勵泡湯 護腎延壽 增心血管彈性！ 健康2.0 20241229【完整版】鄭凱云 楊智鈞 江守山 洪素卿 彭溫雅 雷議宗",
+      "date": "",
+      "url": "https://youtu.be/ABbTSLYgQrQ",
+      "channel": "健康2.0",
+      "channel_id": "UCAqzHNzLTC6Vm5UYE7xw_2A",
+      "source": "auto_search",
+      "added_date": "2026-12-04"
     }
   ],
   "health_media": [
@@ -2413,6 +2425,15 @@
       "source": "auto_search",
       "added_date": "2026-10-26",
       "summary": "台中富足診所院長、心臟外科醫師楊智鈞在臉書粉專「俠醫楊智鈞 - 富足診所血管職人」表示，一般人俗稱腿上的蜘蛛網，其實正確名稱應該稱為「靜脈叢」。特別從…"
+    },
+    {
+      "id": "ne-f4a52e4c",
+      "outlet": "PChome Online 新聞",
+      "title": "如果佛陀握著手術刀︰一個心臟外科醫師的生死覺察 - 社會新聞",
+      "date": "2026-10-02",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMUZ0MVlNZGg4T1RfNTB3UzFUbEhqenRrR3V1QTE0azZBUmR5NkRuNGk3VngtUDFoQ2U5RXRQNU96U0VQSnEwNUNjQ3NhNkdvNHJlc2JHbVJlQ0IwNEFFbFpwZ0hqdkVWV2Zic1pxaDI0TG82QmtqVW9ZeWVzT0ROcmlKa1M1eVVk?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "auto_search",
+      "added_date": "2026-12-04"
     }
   ]
 }
