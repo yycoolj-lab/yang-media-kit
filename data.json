@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T09:45:39.204486+08:00",
+  "last_updated": "2026-12-07T17:28:23.580294+08:00",
   "stats": {
     "facebook_followers": {
       "count": 59000,
@@ -15,17 +15,17 @@
       "display": "131+"
     },
     "media_exposure": {
-      "count": 214,
-      "display": "214+"
+      "count": 215,
+      "display": "215+"
     },
     "book_sales": {
       "count": 5000,
       "display": "5,000+"
     },
     "youtube_views": {
-      "count": 282922,
+      "count": 283357,
       "display": "28.3萬",
-      "subscribers": 450,
+      "subscribers": 461,
       "videos": 81,
       "url": "https://www.youtube.com/@yycoolj"
     },
@@ -2434,6 +2434,16 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMUZ0MVlNZGg4T1RfNTB3UzFUbEhqenRrR3V1QTE0azZBUmR5NkRuNGk3VngtUDFoQ2U5RXRQNU96U0VQSnEwNUNjQ3NhNkdvNHJlc2JHbVJlQ0IwNEFFbFpwZ0hqdkVWV2Zic1pxaDI0TG82QmtqVW9ZeWVzT0ROcmlKa1M1eVVk?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source": "auto_search",
       "added_date": "2026-12-04"
+    },
+    {
+      "id": "ne-de211363",
+      "outlet": "聯合報／元氣網",
+      "title": "亞通菲律賓水力發電潛在訂單逾600億元 綠能、海洋工程雙引擎齊發",
+      "date": "2026-12-04",
+      "url": "https://udn.com/news/story/7241/9920626",
+      "source": "auto_search",
+      "added_date": "2026-12-07",
+      "summary": "亞通利大能源海外能源工程布局進入收割期，今年前三季每股稅後純益達2.01元，年增458.33%，獲利已超越去年全年。亞通今日舉行法說會表示，2027年…"
     }
   ]
 }
