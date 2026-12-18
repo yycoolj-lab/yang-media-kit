@@ -605,6 +605,27 @@ def _parse_ettoday(html, existing_urls, existing_titles, data):
     return items
 
 
+MEDICAL_CONTEXT = re.compile(r"醫師|醫生|外科|診所|心臟|血管|俠醫|靜脈|門診")
+
+
+def article_names_doctor(url):
+    """True when the article mentions the name within ~40 characters of a medical
+    word. False when it only names someone else, or the page cannot be read."""
+    try:
+        resp = requests.get(url, headers=BROWSER_HEADERS, timeout=15)
+        if resp.status_code != 200:
+            return False
+        resp.encoding = resp.apparent_encoding or "utf-8"
+        text = re.sub(r"<script.*?</script>|<style.*?</style>", " ", resp.text, flags=re.S)
+        text = re.sub(r"<[^>]+>", " ", text)
+        for m in re.finditer("楊智鈞", text):
+            if MEDICAL_CONTEXT.search(text[max(0, m.start() - 40):m.end() + 40]):
+                return True
+    except Exception:
+        pass
+    return False
+
+
 def _parse_udn(html, existing_urls, existing_titles, data):
     """Parse UDN search results. Only take results with 'from=searchresult' to avoid
     unrelated sidebar/trending news."""
@@ -617,6 +638,14 @@ def _parse_udn(html, existing_urls, existing_titles, data):
             continue
         # Clean tracking params
         href = re.sub(r'\?from=.*$', '', href)
+        if href in existing_urls:
+            continue
+        # The site search matches the name anywhere in the article, so a namesake
+        # (e.g. a company's finance VP) gets through. When the title does not name
+        # him, the article itself must mention him next to a medical word.
+        if not any(n in title for n in SEARCH_NAMES) and not article_names_doctor(href):
+            print(f"  [skip] name not in a medical context: {title[:40]}")
+            continue
 
         date_str = ""
         parent = a.find_parent(["div", "li"])
@@ -847,7 +876,27 @@ def update_podcast_count(data):
         pod["count"] = count
         pod["display"] = str(count)
         print(f"[PODCAST] episodes {old} -> {count}")
-        return count != old
+        changed = count != old
+        try:
+            eps = requests.get(
+                f"https://itunes.apple.com/lookup?id={PODCAST_ITUNES_ID}&country=tw"
+                "&entity=podcastEpisode&limit=3", timeout=20
+            ).json().get("results", [])
+            eps = [e for e in eps if e.get("wrapperType") == "podcastEpisode"]
+            eps.sort(key=lambda e: e.get("releaseDate", ""), reverse=True)
+            if eps:
+                latest = {
+                    "title": eps[0].get("trackName", "").replace("_", " ", 1).strip(),
+                    "date": eps[0].get("releaseDate", "")[:10],
+                    "url": eps[0].get("trackViewUrl", "").split("&uo=")[0],
+                }
+                if latest["title"] and pod.get("latest") != latest:
+                    pod["latest"] = latest
+                    changed = True
+                    print(f"[PODCAST] latest: {latest['date']} {latest['title'][:40]}")
+        except Exception as e:
+            print(f"[PODCAST] Latest episode lookup failed: {e}")
+        return changed
     except Exception as e:
         print(f"[PODCAST] Error: {e}")
         return False
@@ -1081,6 +1130,8 @@ def yt_channel_feed(channel_id):
                 "channel_id": channel_id,
                 "date": (e.get("published", "") or "")[:10],
                 "duration": 0,
+                # The feed has no duration, but Shorts link to /shorts/<id>.
+                "is_short": "/shorts/" in (e.get("link", "") or ""),
             })
     except Exception as ex:
         print(f"[YT] Feed error for {channel_id}: {ex}")
@@ -1126,6 +1177,11 @@ def search_youtube_shows(data):
             verdict = "own_channel"
         elif any(b in meta["channel"] for b in BRAND_CHANNELS):
             verdict = "brand_channel"
+        elif not meta["channel"] and not meta.get("channel_id"):
+            # Without the channel we cannot tell his own uploads from appearances.
+            verdict = "unconfirmed"
+        elif meta.get("is_short"):
+            verdict = "too_short"
         elif not names_doctor(meta, show_name, existing_simplified):
             # With only a snippet we cannot be sure the name is absent.
             verdict = "no_name" if full_description else "unconfirmed"

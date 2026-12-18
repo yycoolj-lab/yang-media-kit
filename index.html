@@ -511,6 +511,36 @@
         .highlight-box .stat-num { font-size: 1.5em; font-weight: 700; }
         .highlight-box .stat-label { font-size: 0.85em; opacity: 0.85; }
 
+        /* ── Podcast: latest episode line under the card ── */
+        .podcast-latest {
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+            margin-top: 14px;
+            padding: 0 6px;
+            text-decoration: none;
+            color: var(--text);
+            font-size: 0.95em;
+            line-height: 1.6;
+        }
+        .podcast-latest[hidden] { display: none; }
+        .podcast-latest-tag {
+            flex: none;
+            font-size: 0.78em;
+            letter-spacing: 0.12em;
+            color: #7C4A6B;
+            border: 1px solid #7C4A6B;
+            border-radius: 999px;
+            padding: 1px 10px;
+        }
+        .podcast-latest-title { flex: 1; min-width: 0; }
+        .podcast-latest:hover .podcast-latest-title { text-decoration: underline; text-underline-offset: 4px; }
+        .podcast-latest-date { flex: none; color: var(--text-light); font-size: 0.86em; }
+        @media (max-width: 640px) {
+            .podcast-latest { flex-wrap: wrap; gap: 6px 10px; }
+            .podcast-latest-title { flex-basis: 100%; order: 3; }
+        }
+
         /* ── Platform Cards (clinic / FB / YouTube) ── */
         .platform-card {
             display: flex;
@@ -976,6 +1006,11 @@
                 </div>
                 <span class="platform-cta" style="background:#7C4A6B;">收聽</span>
             </a>
+            <a class="podcast-latest" id="podcast-latest" href="#" target="_blank" hidden>
+                <span class="podcast-latest-tag">最新一集</span>
+                <span class="podcast-latest-title" id="podcast-latest-title"></span>
+                <span class="podcast-latest-date" id="podcast-latest-date"></span>
+            </a>
         </div>
 
         <div class="section fade-up band-ink" id="awards">
@@ -1389,6 +1424,14 @@
         // --- Render podcast episode count ---
         const podEl = document.getElementById('podcast-episodes-display');
         if (podEl && data.stats.podcast_episodes) podEl.textContent = data.stats.podcast_episodes.display;
+        const podLatest = data.stats.podcast_episodes && data.stats.podcast_episodes.latest;
+        const podLatestEl = document.getElementById('podcast-latest');
+        if (podLatestEl && podLatest && podLatest.title) {
+            podLatestEl.href = podLatest.url || podLatestEl.href;
+            document.getElementById('podcast-latest-title').textContent = podLatest.title;
+            document.getElementById('podcast-latest-date').textContent = (podLatest.date || '').replace(/-/g, '/');
+            podLatestEl.hidden = false;
+        }
 
         // --- Render TV Shows (grouped by show) with collapse ---
         renderGroupedSection(

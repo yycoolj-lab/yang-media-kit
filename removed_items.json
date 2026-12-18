@@ -356,5 +356,45 @@
     "channel_id": "UCtz0NNF6mp-tFYbgrxv2HlA",
     "_section": "tv_shows",
     "_reason": "same_name_different_person"
+  },
+  {
+    "id": "ne-de211363",
+    "outlet": "聯合報／元氣網",
+    "title": "亞通菲律賓水力發電潛在訂單逾600億元 綠能、海洋工程雙引擎齊發",
+    "date": "2026-12-04",
+    "url": "https://udn.com/news/story/7241/9920626",
+    "source": "auto_search",
+    "added_date": "2026-12-07",
+    "summary": "亞通利大能源海外能源工程布局進入收割期，今年前三季每股稅後純益達2.01元，年增458.33%，獲利已超越去年全年。亞通今日舉行法說會表示，2027年…",
+    "_section": "news_media",
+    "_reason": "same_name_different_person"
+  },
+  {
+    "id": "tv-3b48fc48",
+    "show": "網路直播/專訪",
+    "show_network": "",
+    "title": "《這次，我幫哥哥開刀｜靜脈曲張雷射微創手術紀錄》- 富足診所 / 院長 楊智鈞醫師",
+    "date": "2026-11-26",
+    "url": "https://youtu.be/Ni2Yl2pSF5M",
+    "channel": "",
+    "channel_id": "",
+    "source": "auto_search",
+    "added_date": "2026-12-10",
+    "_section": "tv_shows",
+    "_reason": "own_channel"
+  },
+  {
+    "id": "tv-6c10b037",
+    "show": "網路直播/專訪",
+    "show_network": "",
+    "title": "用成就換安全感，你換到了嗎？  #男性成長#空虛感 #安全感",
+    "date": "2026-12-15",
+    "url": "https://youtu.be/6CvzfGOxiq4",
+    "channel": "男子漢學院",
+    "channel_id": "UCR-HVOcfiW2qLJ4Z6jsYijw",
+    "source": "auto_search",
+    "added_date": "2026-12-17",
+    "_section": "tv_shows",
+    "_reason": "short_clip_of_listed_episode"
   }
 ]
