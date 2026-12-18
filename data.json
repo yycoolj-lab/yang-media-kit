@@ -15,8 +15,8 @@
       "display": "132+"
     },
     "media_exposure": {
-      "count": 220,
-      "display": "220+"
+      "count": 221,
+      "display": "221+"
     },
     "book_sales": {
       "count": 5000,
@@ -2502,6 +2502,16 @@
       "source": "manual",
       "added_date": "2026-12-18",
       "summary": "工商時報書房介紹《如果佛陀握著手術刀》。"
+    },
+    {
+      "id": "ne-c1c31fab",
+      "outlet": "TVBS新聞",
+      "title": "沒刷好牙小心要命！美國心臟協會期刊研究曝震撼真相｜1700健康儀點靈",
+      "date": "2025-11-12",
+      "url": "https://youtu.be/lM5Mhc16cUc",
+      "source": "manual",
+      "added_date": "2026-12-18",
+      "summary": "TVBS 新聞健康單元：引述楊智鈞醫師說明口腔細菌進入血液與心肌梗塞風險的關聯。"
     }
   ]
 }
