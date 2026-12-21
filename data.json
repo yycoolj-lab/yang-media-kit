@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T17:51:51.264304+08:00",
+  "last_updated": "2026-12-21T14:53:16.027625+08:00",
   "stats": {
     "facebook_followers": {
       "count": 60000,
@@ -15,17 +15,17 @@
       "display": "132+"
     },
     "media_exposure": {
-      "count": 221,
-      "display": "221+"
+      "count": 222,
+      "display": "222+"
     },
     "book_sales": {
       "count": 5000,
       "display": "5,000+"
     },
     "youtube_views": {
-      "count": 284328,
-      "display": "28.4萬",
-      "subscribers": 482,
+      "count": 284514,
+      "display": "28.5萬",
+      "subscribers": 483,
       "videos": 81,
       "url": "https://www.youtube.com/@yycoolj"
     },
@@ -2512,6 +2512,16 @@
       "source": "manual",
       "added_date": "2026-12-18",
       "summary": "TVBS 新聞健康單元：引述楊智鈞醫師說明口腔細菌進入血液與心肌梗塞風險的關聯。"
+    },
+    {
+      "id": "ne-0a80f509",
+      "outlet": "自由時報",
+      "title": "健康網》螃蟹夾傷手指 清創2次！醫：有這些症狀速就醫",
+      "date": "2026-12-19",
+      "url": "https://health.ltn.com.tw/article/breakingnews/5677674",
+      "source": "auto_search",
+      "added_date": "2026-12-21",
+      "summary": "許多人熱愛吃海鮮，然不論是廚師或家庭主婦，多需要處理活著的海鮮之經驗。「被螃蟹夾傷，千萬不要覺得是小事。」台中富足診所院長、心臟外科醫師楊智鈞在臉書粉…"
     }
   ]
 }
