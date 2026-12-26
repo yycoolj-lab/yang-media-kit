@@ -15,8 +15,8 @@
       "display": "132+"
     },
     "media_exposure": {
-      "count": 222,
-      "display": "222+"
+      "count": 224,
+      "display": "224+"
     },
     "book_sales": {
       "count": 5000,
@@ -2523,6 +2523,26 @@
       "source": "auto_search",
       "added_date": "2026-12-21",
       "summary": "許多人熱愛吃海鮮，然不論是廚師或家庭主婦，多需要處理活著的海鮮之經驗。「被螃蟹夾傷，千萬不要覺得是小事。」台中富足診所院長、心臟外科醫師楊智鈞在臉書粉…"
+    },
+    {
+      "id": "ne-10a6e9d6",
+      "outlet": "工商時報",
+      "title": "楊智鈞以利他之心 開創靜脈醫學新局",
+      "date": "2026-12-26",
+      "url": "https://www.ctee.com.tw/news/20261226700143-430506",
+      "source": "manual",
+      "added_date": "2026-12-26",
+      "summary": "工商時報《職場達人》人物報導：從心臟血管外科到創辦富足診所，談靜脈疾病治療、UFLA 與 SPOT 的研究發表和國際交流。"
+    },
+    {
+      "id": "ne-b44e519e",
+      "outlet": "工商時報",
+      "title": "把病人當完整的人",
+      "date": "2026-12-26",
+      "url": "https://www.ctee.com.tw/news/20261226700146-430506",
+      "source": "manual",
+      "added_date": "2026-12-26",
+      "summary": "工商時報《職場達人》：介紹富足診所的四項核心精神，精進專業、如實醫療、人本關懷、慈悲利他。"
     }
   ]
 }
